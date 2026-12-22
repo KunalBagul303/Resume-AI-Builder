@@ -50,7 +50,7 @@ An AI-powered Full-Stack Resume Builder built with the MERN Stack that helps use
 ### Deployment
 - Render
 
----
+--
 
 
 ## 📂 Project Structure
